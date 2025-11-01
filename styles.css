@@ -1,0 +1,48 @@
+h2::before{
+    content:"Attention! ";
+    font-weight:bold;
+    color:rgb(229, 23, 23);
+}
+
+h2::after{
+    content:"🚀";
+    color:orange;
+    font-size:16px;
+
+}
+
+p::first-letter{
+    font-weight:bold;
+    color:blue;
+    font-size:20px;
+    float:left;
+    line-height:1;
+    margin-right:0.1em;
+}
+
+p::first-line{
+    background-color:coral;
+    font-style:italic;
+
+}
+
+input::placeholder{
+    font-style: italic;
+    color:gray;
+}
+
+::selection{
+    background: limegreen;
+    color:rgb(9, 8, 8);
+
+}
+
+ul li::marker {
+    content: "✔️ "; 
+    color: green;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
